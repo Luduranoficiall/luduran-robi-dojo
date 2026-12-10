@@ -1,0 +1,6 @@
+out/
+data/
+*.class
+.env
+.env.*
+!.env.example
